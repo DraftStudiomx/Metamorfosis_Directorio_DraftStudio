@@ -80,7 +80,7 @@ export const MEMBERS: Member[] = [
   },
   {
     name: "María Isabel Coria Zavaleta",
-    company: "VitaHelth y Vida Divina",
+    company: "VitaHealth y Vida Divina",
     category: "Productos de Salud y Bienestar",
     phone: "477 275 2141",
     photo: "/members/maria-isabel-coria-zavaleta.jpg",
