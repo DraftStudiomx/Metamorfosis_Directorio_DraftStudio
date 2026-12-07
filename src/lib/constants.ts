@@ -93,13 +93,6 @@ export const MEMBERS: Member[] = [
     photo: "/members/martin-guadalupe-tadeo-caldera.jpg",
   },
   {
-    name: "Mónica Romero Romo",
-    company: "ROMS Agency",
-    category: "Marketing Digital",
-    phone: "477 575 3633",
-    photo: "/members/monica-romero-romo.jpg",
-  },
-  {
     name: "Oscar Gabino Espinosa Yada",
     company: "Centro Optico Tamaulipas",
     category: "Cuidado de Ojos",
@@ -119,13 +112,6 @@ export const MEMBERS: Member[] = [
     category: "Panadería y Repostería",
     phone: "477 795 9621",
     photo: "/members/paulina-monserrat-vazquez-villegas.jpg",
-  },
-  {
-    name: "Polette Lucero Trenado Andalón",
-    company: "Mundo de cuidados",
-    category: "Servicio de enfermería y niñeras",
-    phone: "477 465 6117",
-    photo: "/members/polette-lucero-trenado-andalon.jpg",
   },
   {
     name: "Raul Alejandro Lizárraga Páez",
