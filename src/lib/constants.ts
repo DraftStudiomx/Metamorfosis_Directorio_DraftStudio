@@ -23,6 +23,13 @@ export type Member = {
  */
 export const MEMBERS: Member[] = [
   {
+    name: "Celina Saavedra",
+    company: "Celina RP",
+    category: "Agencia de Activaciones",
+    phone: "477 414 5533",
+    photo: "/members/celina-saavedra.jpg",
+  },
+  {
     name: "Ernesto Vazquez Lara",
     company: "Contavlic",
     category: "Contador",
@@ -119,6 +126,13 @@ export const MEMBERS: Member[] = [
     category: "Fisioterapia",
     phone: "668 212 2528",
     photo: "/members/raul-alejandro-lizarraga-paez.jpg",
+  },
+  {
+    name: "Roberto Carlos Torres Pérez",
+    company: "Shawara Marketing",
+    category: "Marketing Digital",
+    phone: "443 241 3686",
+    photo: "/members/roberto-carlos-torres-perez.jpg",
   },
   {
     name: "Sergio Eduardo López Lázaro",
